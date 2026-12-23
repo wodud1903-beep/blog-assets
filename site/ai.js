@@ -2,8 +2,16 @@
 (function () {
   var $ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var menu = document.getElementById("gt-menu"), find = document.getElementById("gt-search"), box = document.getElementById("gt-find");
-  if (menu) menu.onclick = function () { var b = document.querySelector(".hamburger-menu"); if (b) b.click(); };
-  if (find) find.onclick = function () { var o = box.classList.toggle("open"); find.setAttribute("aria-expanded", o); if (o) box.querySelector("input").focus(); };
+  var side = document.querySelector(".sidebar-container"), root = document.body;
+  function drawer(open) { root.classList.toggle("gt-open", open); if (menu) menu.setAttribute("aria-expanded", open); }
+  function search(open) { box.classList.toggle("open", open); find.setAttribute("aria-expanded", open); if (open) box.querySelector("input").focus(); }
+  if (menu && side) {
+    menu.setAttribute("aria-expanded", "false");
+    menu.onclick = function () { var o = !root.classList.contains("gt-open"); if (o && box) search(false); drawer(o); if (o) $("details", side).forEach(function (d) { d.open = true; }); };
+    document.addEventListener("click", function (e) { if (!side.contains(e.target) && !menu.contains(e.target)) drawer(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && root.classList.contains("gt-open")) { drawer(false); menu.focus(); } });
+  }
+  if (find && box) find.onclick = function () { drawer(false); search(!box.classList.contains("open")); };
   var here = decodeURIComponent(location.pathname);
   $(".gt-nav a").forEach(function (a) { if (decodeURIComponent(a.pathname) === here) { a.className = "on"; a.setAttribute("aria-current", "page"); } });
   function sharp(im, size) {

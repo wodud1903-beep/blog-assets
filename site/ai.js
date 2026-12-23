@@ -6,6 +6,14 @@
   if (find) find.onclick = function () { var o = box.classList.toggle("open"); find.setAttribute("aria-expanded", o); if (o) box.querySelector("input").focus(); };
   var here = decodeURIComponent(location.pathname);
   $(".gt-nav a").forEach(function (a) { if (decodeURIComponent(a.pathname) === here) { a.className = "on"; a.setAttribute("aria-current", "page"); } });
+  function sharp(im, size) {
+    if (im.src.indexOf("googleusercontent.com") < 0) return;
+    var src = im.src.replace(/=[ws]\d+[^/]*$/, "");
+    im.removeAttribute("srcset"); im.removeAttribute("sizes"); im.src = src + size + "-p-k-no-nu"; im.alt = "";
+  }
+  $(".PopularPosts .item-thumbnail img").forEach(function (im) { sharp(im, "=w640-h360"); });
+  var lab = document.querySelector(".label-view .search-label");
+  if (lab) { var box2 = lab.parentNode; box2.textContent = ""; box2.appendChild(lab); box2.appendChild(document.createTextNode(" 글 모음")); }
   if (document.body.classList.contains("item-view")) return;
   var CDN = "https://cdn.jsdelivr.net/gh/wodud1903-beep/blog-assets@";
   function each(root) {
@@ -13,9 +21,7 @@
     $(".post", root).forEach(function (p) {
       var im = p.querySelector(".snippet-thumbnail img"), t = p.querySelector(".post-title a");
       if (im) {
-        var big = p.closest(".FeaturedPost") ? "=w1000-h563" : "=w640-h360", src = im.src.replace(/=w\d+[^/]*$/, "");
-        if (src.indexOf("googleusercontent.com") > 0) { im.removeAttribute("srcset"); im.removeAttribute("sizes"); im.src = src + big + "-p-k-no-nu"; }
-        im.alt = "";
+        sharp(im, p.closest(".FeaturedPost") ? "=w1000-h563" : "=w640-h360");
       } else if (t) need.push([p, t.href.replace(/^http:/, "https:")]);
     });
     if (!need.length || !window.fetch) return;

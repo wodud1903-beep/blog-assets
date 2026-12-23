@@ -38,4 +38,19 @@
     }).catch(function () {});
   }
   each(document);
+  /* 첫 화면에 글을 더 채운다(블로거가 몇 개만 보내 줄 때가 있다). 세 칸이 맞게 자르고 '글 더보기' 주소도 맞춘다 */
+  var list = document.querySelector("#Blog1 .blog-posts"), pager = document.querySelector("a.blog-pager-older-link");
+  if (!document.querySelector(".gt-hero") || !list || !pager || !window.fetch) return;
+  fetch(pager.href).then(function (r) { return r.text(); }).then(function (t) {
+    var d = new DOMParser().parseFromString(t, "text/html"), next = d.querySelector("a.blog-pager-older-link"), add = document.createElement("div");
+    $("#Blog1 .blog-posts > article", d).forEach(function (a) { $("script", a).forEach(function (x) { x.remove(); }); add.appendChild(document.importNode(a, true)); });
+    if (!add.children.length) return;
+    each(add);
+    var pick = $("article", add).filter(function (a) { return a.classList.contains("post-outer-container"); });
+    pick.forEach(function (a) { list.appendChild(a); });
+    var all = $(":scope > article", list), cut = next || all.length > 9;
+    while (cut && (all.length > 9 || all.length % 3)) list.removeChild(all.pop());
+    if (cut) { var tm = all[all.length - 1].querySelector("time.published"); pager.href = "/search?updated-max=" + encodeURIComponent(tm.getAttribute("datetime")) + "&max-results=9"; }
+    else pager.style.setProperty("display", "none", "important");
+  }).catch(function () {});
 })();

@@ -1548,5 +1548,43 @@
   "creator": "Nilo Velez",
   "source": "wordpress",
   "page": "https://wordpress.org/photos/photo/259678bae9/"
+ },
+ {
+  "name": "phone-greeting",
+  "file": "phone-greeting.jpg",
+  "tags": [
+   "스마트폰",
+   "문자",
+   "새해",
+   "인사"
+  ],
+  "size": [
+   1120,
+   1232
+  ],
+  "license": "CC0",
+  "creator": "NeONBRAND",
+  "source": "wikimedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+  "changes": "화면 내용을 직접 그린 예시로 바꿈"
+ },
+ {
+  "name": "phone-wrong-name",
+  "file": "phone-wrong-name.jpg",
+  "tags": [
+   "스마트폰",
+   "문자",
+   "실수",
+   "새해"
+  ],
+  "size": [
+   1120,
+   1232
+  ],
+  "license": "CC0",
+  "creator": "NeONBRAND",
+  "source": "wikimedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+  "changes": "화면 내용을 직접 그린 예시로 바꿈"
  }
 ]

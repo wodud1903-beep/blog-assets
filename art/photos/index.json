@@ -1408,5 +1408,145 @@
    1600,
    1067
   ]
+ },
+ {
+  "name": "mart-shelf",
+  "file": "mart-shelf.jpg",
+  "tags": [
+   "마트",
+   "장보기",
+   "과일",
+   "진열대"
+  ],
+  "size": [
+   1600,
+   1200
+  ],
+  "license": "CC0",
+  "creator": "Pooja Derashri",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/51465c5b63/"
+ },
+ {
+  "name": "mart-melon",
+  "file": "mart-melon.jpg",
+  "tags": [
+   "마트",
+   "장보기",
+   "과일"
+  ],
+  "size": [
+   1600,
+   900
+  ],
+  "license": "CC0",
+  "creator": "Hilaludin Wahid",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/42463998b7/"
+ },
+ {
+  "name": "store-night",
+  "file": "store-night.jpg",
+  "tags": [
+   "가게",
+   "쇼핑",
+   "밤",
+   "영업시간"
+  ],
+  "size": [
+   1600,
+   1066
+  ],
+  "license": "CC0",
+  "creator": "iios9402",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/837640eb6d/"
+ },
+ {
+  "name": "gift-boxes",
+  "file": "gift-boxes.jpg",
+  "tags": [
+   "선물",
+   "크리스마스",
+   "포장"
+  ],
+  "size": [
+   975,
+   1300
+  ],
+  "license": "CC0",
+  "creator": "Bigul Malayi",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/120694383a/"
+ },
+ {
+  "name": "xmas-market-night",
+  "file": "xmas-market-night.jpg",
+  "tags": [
+   "크리스마스",
+   "마켓",
+   "밤",
+   "행사"
+  ],
+  "size": [
+   1600,
+   1200
+  ],
+  "license": "CC0",
+  "creator": "Hans-Gerd Gerhards",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/2966394f7b/"
+ },
+ {
+  "name": "xmas-market-square",
+  "file": "xmas-market-square.jpg",
+  "tags": [
+   "크리스마스",
+   "마켓",
+   "광장",
+   "행사"
+  ],
+  "size": [
+   1600,
+   1200
+  ],
+  "license": "CC0",
+  "creator": "Hans-Gerd Gerhards",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/5716394f7e/"
+ },
+ {
+  "name": "hospital-room",
+  "file": "hospital-room.jpg",
+  "tags": [
+   "병원",
+   "검진",
+   "건강"
+  ],
+  "size": [
+   1600,
+   1068
+  ],
+  "license": "CC0",
+  "creator": "sreejagroups",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/8266470866/"
+ },
+ {
+  "name": "mart-aisle",
+  "file": "mart-aisle.jpg",
+  "tags": [
+   "마트",
+   "장보기",
+   "진열대"
+  ],
+  "size": [
+   1600,
+   1066
+  ],
+  "license": "CC0",
+  "creator": "Nilo Velez",
+  "source": "wordpress",
+  "page": "https://wordpress.org/photos/photo/259678bae9/"
  }
 ]

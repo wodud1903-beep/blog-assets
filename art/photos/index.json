@@ -1727,5 +1727,78 @@
   "creator": "sergeitokmakov",
   "page": "https://pixabay.com/photos/gavel-justice-judge-courtroom-7499911/",
   "source": "pixabay"
+ },
+ {
+  "name": "glasses-book",
+  "file": "glasses-book.jpg",
+  "tags": [
+   "안경",
+   "연말정산",
+   "책",
+   "의료비"
+  ],
+  "size": [
+   1280,
+   854
+  ],
+  "license": "Pixabay",
+  "creator": "congerdesign",
+  "page": "https://pixabay.com/photos/book-read-glasses-reading-glasses-4600757/",
+  "source": "pixabay"
+ },
+ {
+  "name": "korean-bell-snow",
+  "file": "korean-bell-snow.jpg",
+  "tags": [
+   "종",
+   "제야의 종",
+   "새해",
+   "겨울",
+   "한옥"
+  ],
+  "size": [
+   852,
+   1280
+  ],
+  "license": "Pixabay",
+  "creator": "anykeep",
+  "page": "https://pixabay.com/photos/temple-korea-winter-snow-buddhism-5909802/",
+  "source": "pixabay"
+ },
+ {
+  "name": "dec31-blocks",
+  "file": "dec31-blocks.jpg",
+  "tags": [
+   "12월 31일",
+   "마감",
+   "연말",
+   "달력"
+  ],
+  "size": [
+   1280,
+   847
+  ],
+  "license": "Pixabay",
+  "creator": "Alexas_Fotos",
+  "page": "https://pixabay.com/photos/new-years-day-sylvester-3900673/",
+  "source": "pixabay"
+ },
+ {
+  "name": "folders-stack",
+  "file": "folders-stack.jpg",
+  "tags": [
+   "서류",
+   "정리",
+   "제도",
+   "신청"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "RosZie",
+  "page": "https://pixabay.com/photos/folders-files-office-binders-desk-7382940/",
+  "source": "pixabay"
  }
 ]

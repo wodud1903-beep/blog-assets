@@ -14,6 +14,19 @@
   if (find && box) find.onclick = function () { drawer(false); search(!box.classList.contains("open")); };
   var here = decodeURIComponent(location.pathname);
   $(".gt-nav a").forEach(function (a) { if (decodeURIComponent(a.pathname) === here) { a.className = "on"; a.setAttribute("aria-current", "page"); } });
+  /* '이슈 정리' 메뉴는 그 주제의 글이 하나라도 올라온 뒤에만 보인다(빈 메뉴를 만들지 않는다) */
+  var nav = document.querySelector(".gt-nav"), LATE = "이슈 정리", KEY = "gt-late-1";
+  function late() {
+    var a = document.createElement("a"); a.href = "/search/label/" + encodeURIComponent(LATE); a.textContent = LATE;
+    if (here === "/search/label/" + LATE) { a.className = "on"; a.setAttribute("aria-current", "page"); }
+    nav.insertBefore(a, nav.lastElementChild);
+  }
+  if (nav && window.fetch) {
+    var seen = null; try { seen = localStorage.getItem(KEY); } catch (e) {}
+    if (seen) late(); else fetch("/feeds/posts/summary/-/" + encodeURIComponent(LATE) + "?alt=json&max-results=1").then(function (r) { return r.json(); }).then(function (d) {
+      if (+d.feed.openSearch$totalResults.$t > 0) { try { localStorage.setItem(KEY, "1"); } catch (e) {} late(); }
+    }).catch(function () {});
+  }
   function sharp(im, size) {
     if (im.src.indexOf("googleusercontent.com") < 0) return;
     var src = im.src.replace(/=[ws]\d+[^/]*$/, "");

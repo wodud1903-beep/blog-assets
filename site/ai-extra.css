@@ -1,1 +1,8 @@
 /* 퇴근 전 AI 작은 수정은 여기에. 최대 12시간 늦게 반영된다 */
+/* 글꼴이 늦게 와도 줄이 밀리지 않게, 기본 글꼴의 폭을 Pretendard·Black Han Sans 에 맞춘 대기용 글꼴(2026-12-24 속도 점검) */
+@font-face{font-family:PreFB;src:local("Noto Sans CJK KR Regular"),local("Noto Sans CJK KR"),local("NotoSansCJKkr-Regular"),local("Noto Sans KR"),local("NotoSansKR-Regular"),local("Malgun Gothic");font-weight:100 500;size-adjust:93.94%;ascent-override:101.4%;descent-override:25.7%;line-gap-override:0%}
+@font-face{font-family:PreFB;src:local("Noto Sans CJK KR Bold"),local("NotoSansCJKkr-Bold"),local("Noto Sans KR Bold"),local("NotoSansKR-Bold"),local("Malgun Gothic Bold"),local("Noto Sans CJK KR"),local("Malgun Gothic");font-weight:600 900;size-adjust:93.94%;ascent-override:101.4%;descent-override:25.7%;line-gap-override:0%}
+@font-face{font-family:BhsFB;src:local("Noto Sans CJK KR Bold"),local("NotoSansCJKkr-Bold"),local("Noto Sans KR Bold"),local("NotoSansKR-Bold"),local("Malgun Gothic Bold"),local("Noto Sans CJK KR"),local("Malgun Gothic");font-weight:100 900;size-adjust:90.98%;ascent-override:86.8%;descent-override:23.1%;line-gap-override:27.5%}
+body{font-family:"Pretendard Variable",Pretendard,PreFB,"Apple SD Gothic Neo","Malgun Gothic",sans-serif!important}
+.gt-logo,.gt-foot b{font-family:"Black Han Sans",BhsFB,"Pretendard Variable",sans-serif}
+.gt-hero h1{font-family:"Black Han Sans",BhsFB,"Pretendard Variable",sans-serif!important}

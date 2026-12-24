@@ -1640,5 +1640,92 @@
   "source": "wikimedia",
   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
   "changes": "화면 내용을 직접 그린 예시로 바꿈"
+ },
+ {
+  "name": "scales-gavel",
+  "file": "scales-gavel.jpg",
+  "tags": [
+   "재판",
+   "저울",
+   "법",
+   "이슈"
+  ],
+  "size": [
+   1280,
+   960
+  ],
+  "license": "Pixabay",
+  "creator": "succo",
+  "page": "https://pixabay.com/photos/hammer-libra-dish-justice-law-802301/",
+  "source": "pixabay"
+ },
+ {
+  "name": "gavel-books",
+  "file": "gavel-books.jpg",
+  "tags": [
+   "재판",
+   "법",
+   "판결"
+  ],
+  "size": [
+   1280,
+   960
+  ],
+  "license": "Pixabay",
+  "creator": "succo",
+  "page": "https://pixabay.com/photos/hammer-books-law-dish-lawyer-719066/",
+  "source": "pixabay"
+ },
+ {
+  "name": "chairs-rows",
+  "file": "chairs-rows.jpg",
+  "tags": [
+   "회의",
+   "강당",
+   "총회",
+   "의자"
+  ],
+  "size": [
+   1280,
+   854
+  ],
+  "license": "Pixabay",
+  "creator": "jhenning",
+  "page": "https://pixabay.com/photos/chairs-furniture-rows-conference-7951845/",
+  "source": "pixabay"
+ },
+ {
+  "name": "gavel",
+  "file": "gavel.jpg",
+  "tags": [
+   "재판",
+   "법",
+   "결정"
+  ],
+  "size": [
+   1280,
+   711
+  ],
+  "license": "Pixabay",
+  "creator": "qimono",
+  "page": "https://pixabay.com/photos/gavel-auction-law-hammer-symbol-2492011/",
+  "source": "pixabay"
+ },
+ {
+  "name": "gavel-dark",
+  "file": "gavel-dark.jpg",
+  "tags": [
+   "재판",
+   "저울",
+   "법"
+  ],
+  "size": [
+   1280,
+   914
+  ],
+  "license": "Pixabay",
+  "creator": "sergeitokmakov",
+  "page": "https://pixabay.com/photos/gavel-justice-judge-courtroom-7499911/",
+  "source": "pixabay"
  }
 ]

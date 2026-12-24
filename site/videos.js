@@ -46,7 +46,7 @@
     ".ytc button:hover i,.ytc button:focus-visible i{background:#e11d48}.ytc button:focus-visible{outline:3px solid " + warm[2] + ";outline-offset:3px}" +
     ".ytt{flex:1;min-width:0}.ytt .ytg{display:inline-block;padding:3px 11px;border-radius:99px;background:" + warm[2] + ";color:#fff;font-size:14px;font-weight:700;line-height:1.5}" +
     ".ytt b{display:block;margin:9px 0 8px;color:" + warm[1] + ";font-size:19px;line-height:1.45}.ytt a{display:inline-block;padding:8px 0;color:" + warm[1] + ";font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:3px}" +
-    ".ytf{width:min(100%,340px);aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#111}.ytc.long .ytf{width:100%;aspect-ratio:16/9}.ytf iframe{display:block;width:100%;height:100%;border:0}" +
+    ".ytf{width:min(100%,300px);aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#111}.ytc.long .ytf{width:100%;aspect-ratio:16/9}.ytf iframe{display:block;width:100%;height:100%;border:0}" +
     ".ytc.on{flex-direction:column}.ytc.on .ytt{text-align:center}" +
     "@media(max-width:520px){.ytc.long:not(.on){flex-direction:column;align-items:stretch}.ytc.long button{width:100%;max-width:none}.ytt b{font-size:17px}}";
 

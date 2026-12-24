@@ -1586,5 +1586,59 @@
   "source": "wikimedia",
   "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
   "changes": "화면 내용을 직접 그린 예시로 바꿈"
+ },
+ {
+  "name": "phone-wrong-close",
+  "file": "phone-wrong-close.jpg",
+  "tags": [
+   "문자",
+   "실수",
+   "새해"
+  ],
+  "size": [
+   1134,
+   1361
+  ],
+  "license": "CC0",
+  "creator": "NeONBRAND",
+  "source": "wikimedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+  "changes": "화면 내용을 직접 그린 예시로 바꿈"
+ },
+ {
+  "name": "phone-greeting-close",
+  "file": "phone-greeting-close.jpg",
+  "tags": [
+   "문자",
+   "인사",
+   "새해"
+  ],
+  "size": [
+   1134,
+   1361
+  ],
+  "license": "CC0",
+  "creator": "NeONBRAND",
+  "source": "wikimedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+  "changes": "화면 내용을 직접 그린 예시로 바꿈"
+ },
+ {
+  "name": "phone-typing",
+  "file": "phone-typing.jpg",
+  "tags": [
+   "문자",
+   "기다림",
+   "새해"
+  ],
+  "size": [
+   1134,
+   1361
+  ],
+  "license": "CC0",
+  "creator": "NeONBRAND",
+  "source": "wikimedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+  "changes": "화면 내용을 직접 그린 예시로 바꿈"
  }
 ]

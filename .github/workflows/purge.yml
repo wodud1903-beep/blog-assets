@@ -3,7 +3,7 @@ name: purge-cdn
 on:
   push:
     branches: [main]
-    paths: ["site/videos.json", "site/videos.js", "site/ai-extra.css"]
+    paths: ["site/videos.json", "site/videos.js", "site/ai-extra.css", "site/count.js", ".github/workflows/purge-cdn.yml"]
 permissions: {}
 jobs:
   purge:
@@ -12,6 +12,6 @@ jobs:
     steps:
       - run: |
           sleep 20
-          for f in site/videos.json site/videos.js site/ai-extra.css; do
+          for f in site/videos.json site/videos.js site/ai-extra.css site/count.js; do
             curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" | head -c 300; echo
           done

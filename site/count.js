@@ -1,3 +1,9 @@
+/* 유튜브 채널 이름이 'AI 백과'에서 '요즘백과'로 바뀌었다(2026-12-25). 테마에 박혀 있는 옛 이름을 화면에서 바꿔 보여 준다.
+   다음에 테마를 고칠 때 site/ai-theme.json(이미 새 이름)으로 바꾸면 이 덩어리는 지워도 된다. */
+(function () {
+  var b = document.querySelectorAll('.t5 b');
+  for (var i = 0; i < b.length; i++) if (b[i].textContent === '유튜브 AI 백과') b[i].textContent = '유튜브 요즘백과';
+})();
 /* 퇴근 전 AI 메뉴에 나중에 생긴 주제 '여행·축제'를 붙인다. 그 주제의 글이 하나라도 올라온 뒤에만 보인다(빈 메뉴를 만들지 않는다).
    ai.js 는 테마에 버전이 고정돼 있어 테마를 고치지 않고 여기에 둔다. 2jy.kr 에는 .gt-nav 가 없어 아무 일도 하지 않는다. */
 (function () {

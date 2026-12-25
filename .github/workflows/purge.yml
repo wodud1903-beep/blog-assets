@@ -3,7 +3,7 @@ name: purge-cdn
 on:
   push:
     branches: [main]
-    paths: ["site/videos.json", "site/videos.js", "site/ai-extra.css", "site/count.js", ".github/workflows/purge-cdn.yml"]
+    paths: ["site/videos.json", "site/videos.js", "site/ai-extra.css", "site/count.js", ".github/workflows/purge.yml"]
 permissions: {}
 jobs:
   purge:

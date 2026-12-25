@@ -8,8 +8,8 @@ body{font-family:"Pretendard Variable",Pretendard,PreFB,"Apple SD Gothic Neo","M
 .gt-hero h1{font-family:"Black Han Sans",BhsFB,"Pretendard Variable",sans-serif!important}
 
 /* 2026-12-25 검색 점검: 날짜 옆에 글쓴이를 한 줄로, 휴대폰에서 메뉴 소개 글을 넓게 */
-.item-view .post>.post-header{display:inline-block!important;margin:0!important}
+.item-view .post>.post-header{display:inline-block!important;margin:8px 0 18px!important;vertical-align:top!important}
 .item-view .post>.post-header .post-timestamp{margin:0!important}
-.item-view .post>.gt-by{display:inline-block!important;margin:8px 0 18px!important;font-size:inherit!important}
+.item-view .post>.gt-by{display:inline-block!important;margin:8px 0 18px!important;font-size:inherit!important;vertical-align:top!important}
 .item-view .post>.gt-by::before{content:"·";margin:0 7px;color:#a79fc6}
 @media (max-width:700px){.post-filter-message{display:block!important;position:relative}.post-filter-message>div{display:block!important;width:auto!important;padding:0!important}.post-filter-message>div:last-child{position:absolute;right:20px;top:20px}.post-filter-message .gt-lead{font-size:15.5px;margin-top:12px}}

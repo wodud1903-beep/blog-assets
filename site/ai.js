@@ -34,11 +34,14 @@
   }
   $(".PopularPosts .item-thumbnail img").forEach(function (im) { sharp(im, "=w640-h360"); });
   var lab = document.querySelector(".label-view .search-label");
-  if (lab) { var box2 = lab.parentNode; box2.textContent = ""; box2.appendChild(lab); box2.appendChild(document.createTextNode(" 글 모음")); }
+  if (lab && lab.tagName !== "H1") { var box2 = lab.parentNode; box2.textContent = ""; box2.appendChild(lab); box2.appendChild(document.createTextNode(" 글 모음")); }
+  /* 날짜를 우리말 순서로: '12월 25, 2026' → '2026년 12월 25일' */
+  function kdate(r) { $("time.published", r).forEach(function (t) { var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(t.getAttribute("datetime") || ""); if (m) t.textContent = m[1] + "년 " + +m[2] + "월 " + +m[3] + "일"; }); }
+  kdate(document);
   if (document.body.classList.contains("item-view")) return;
   var CDN = "https://cdn.jsdelivr.net/gh/wodud1903-beep/blog-assets@";
   function each(root) {
-    var need = [];
+    var need = []; kdate(root);
     $(".post", root).forEach(function (p) {
       var im = p.querySelector(".snippet-thumbnail img"), t = p.querySelector(".post-title a");
       if (im) {

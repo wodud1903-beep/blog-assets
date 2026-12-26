@@ -1,0 +1,65 @@
+{
+ "comments": [
+  {
+   "video_id": "vQIGhTDHzLk",
+   "text": "💡 계산에 쓴 15.6km/L는 2WD에 18인치 바퀴일 때의 숫자예요.\n20인치를 고르면 14.6, 사륜구동까지 넣으면 13km/L대로 내려가서 본전도 그만큼 늦어져요.\n\n1만 km, 1만 5천 km, 2만 km를 탈 때 몇 년 걸리는지는 글에 표로 정리해 뒀어요.\n👉 https://gotohome8.blogspot.com/2026/12/199.html\n(주소가 안 눌리면 채널 이름을 눌러 프로필 링크로 오세요)"
+  },
+  {
+   "video_id": "ueh931N6tSE",
+   "text": "🌅 멀리 못 가셔도 괜찮아요. 이맘때 해는 정동쪽이 아니라 남쪽으로 조금 치우친 곳에서 떠요.\n휴대폰 나침반으로 118도를 가리키면 그쪽이 해 뜨는 자리예요. 동남향 창문이면 집에서도 보여요.\n\n서울·부산 등 17곳의 해 뜨는 시각은 표로 정리해 뒀어요.\n👉 https://2jy.kr/sunrise-time-2027/\n(주소가 안 눌리면 채널 이름을 눌러 프로필 링크로 오세요)"
+  }
+ ],
+ "reads": [
+  {
+   "name": "uploads",
+   "url": "https://www.googleapis.com/youtube/v3/playlistItems",
+   "query": {
+    "part": "snippet,status",
+    "playlistId": "UUcz3NzgbBpeD_A6yvTqDRgQ",
+    "maxResults": "20"
+   }
+  },
+  {
+   "name": "1",
+   "url": "https://www.googleapis.com/youtube/v3/videos",
+   "query": {
+    "part": "snippet,statistics,status,contentDetails",
+    "id": "UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,TTNWZ6HIn0Q,ZMF8aGxG0a0,m3qkRmU3uqg",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "2",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-27",
+    "metrics": "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained",
+    "dimensions": "video",
+    "sort": "-views",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "3",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-27",
+    "metrics": "views,engagedViews,averageViewPercentage",
+    "dimensions": "video,insightTrafficSourceType",
+    "filters": "video==UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,TTNWZ6HIn0Q,ZMF8aGxG0a0,m3qkRmU3uqg"
+   }
+  },
+  {
+   "name": "4",
+   "url": "https://www.googleapis.com/youtube/v3/channels",
+   "query": {
+    "part": "statistics",
+    "id": "UCcz3NzgbBpeD_A6yvTqDRgQ"
+   }
+  }
+ ]
+}

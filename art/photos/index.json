@@ -3021,5 +3021,73 @@
   "creator": "jsachs99",
   "page": "https://pixabay.com/photos/fireworks-night-sea-celebration-10484019/",
   "source": "pixabay"
+ },
+ {
+  "name": "passport-hand",
+  "file": "passport-hand.jpg",
+  "tags": [
+   "여행",
+   "공항",
+   "연휴"
+  ],
+  "size": [
+   1280,
+   821
+  ],
+  "license": "Pixabay",
+  "creator": "JoshuaWoroniecki",
+  "page": "https://pixabay.com/photos/merry-christmas-boarding-pass-travel-5219496/",
+  "source": "pixabay"
+ },
+ {
+  "name": "dec25-blocks",
+  "file": "dec25-blocks.jpg",
+  "tags": [
+   "성탄절",
+   "달력",
+   "연말"
+  ],
+  "size": [
+   1280,
+   859
+  ],
+  "license": "Pixabay",
+  "creator": "erwinbosman",
+  "page": "https://pixabay.com/photos/christmas-25-december-10608230/",
+  "source": "pixabay"
+ },
+ {
+  "name": "calendar-pen",
+  "file": "calendar-pen.jpg",
+  "tags": [
+   "달력",
+   "계획",
+   "일정"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "Ralf1403",
+  "page": "https://pixabay.com/photos/calendar-meeting-planning-10045176/",
+  "source": "pixabay"
+ },
+ {
+  "name": "autumn-forest",
+  "file": "autumn-forest.jpg",
+  "tags": [
+   "가을",
+   "단풍",
+   "숲"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "jplenio",
+  "page": "https://pixabay.com/photos/forest-woods-autumn-nature-3804001/",
+  "source": "pixabay"
  }
 ]

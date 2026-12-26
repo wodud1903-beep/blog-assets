@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Gemini Agent Not Showing Up? 5 Official Conditions to Check",
+   "description": "If the Gemini Agent menu is missing or nothing happens, check these in order.\n\n1) You are 18 or older\n2) You use a personal Google account (not work, school or child)\n3) Activity is turned on\n4) Tasks from Gemini is turned on\n5) Gmail and Calendar are connected\n\nIt is rolling out gradually, so update the app and check again in a few days. Checked December 26."
+  },
+  "ja": {
+   "title": "Geminiエージェントが表示されない?確認したい公式の条件5つ",
+   "description": "Geminiエージェントのメニューが出ない、動かないときの確認順です。\n\n1) 18歳以上\n2) 個人のGoogleアカウント(会社・学校・子どもは不可)\n3) 履歴(アクティビティ)をオン\n4) Geminiのタスクをオン\n5) Gmailとカレンダーを接続\n\n順次提供中なので、アプリを更新して数日後にもう一度確認してください。12月26日確認。"
+  },
+  "id": {
+   "title": "Gemini Agent Tidak Muncul? Cek 5 Syarat Resmi Ini",
+   "description": "Kalau menu Gemini Agent tidak muncul, cek berurutan:\n\n1) Usia 18 tahun ke atas\n2) Akun Google pribadi (bukan kantor, sekolah, atau anak)\n3) Aktivitas dinyalakan\n4) Tugas dari Gemini dinyalakan\n5) Gmail dan Kalender terhubung\n\nFitur ini dibuka bertahap. Perbarui aplikasi lalu cek lagi beberapa hari kemudian."
+  }
+ }
+}

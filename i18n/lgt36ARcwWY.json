@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "New Year's Eve in Seoul: Does the Last Subway Really Run Until 2 a.m.?",
+   "description": "Getting home after the Bosingak bell ceremony on December 31, 2026, from Seoul's official notice.\n\n· Event: 23:15-00:25 around Bosingak\n· Subway extended until 2 a.m.\n· Trains skip Jonggak Station from 23:00 until the event ends\n· Use Anguk, Jongno 3-ga, Euljiro 1-ga or Gwanghwamun instead\n\nLast year the final trains left central stations at 1:41-1:56 and stopped partway. Check times for your station in the official app."
+  },
+  "ja": {
+   "title": "ソウルの大晦日、終電は本当に2時まで?普信閣カウントダウンの帰り道",
+   "description": "2026年12月31日の普信閣「除夜の鐘」の帰り道を、ソウル市の公式案内で整理しました。\n\n・行事:23:15〜00:25\n・地下鉄は深夜2時まで延長\n・鐘閣駅は23時から行事終了まで通過\n・帰りは安国、鍾路3街、乙支路入口、光化門駅へ\n\n昨年の最終電車は1:41〜1:56に都心を出て途中駅止まりでした。駅ごとの時刻は公式アプリで確認してください。"
+  },
+  "id": {
+   "title": "Malam Tahun Baru di Seoul: Benarkah Kereta Terakhir Sampai Jam 2 Pagi?",
+   "description": "Cara pulang setelah upacara lonceng Bosingak 31 Desember 2026, dari pengumuman resmi Seoul.\n\n· Acara: 23.15-00.25\n· Kereta bawah tanah diperpanjang sampai pukul 2 pagi\n· Stasiun Jonggak dilewati mulai pukul 23.00\n· Pakai stasiun Anguk, Jongno 3-ga, Euljiro 1-ga, atau Gwanghwamun\n\nCek jadwal stasiun Anda di aplikasi resmi."
+  }
+ }
+}

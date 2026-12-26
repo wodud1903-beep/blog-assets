@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "New Year's Resolutions That Last: Ask AI in This Order",
+   "description": "Three prompts for ChatGPT, Gemini and Claude.\n\n1) Turn the goal into numbers (say how much time you have each day)\n2) Make a 12-week plan with very easy first two weeks\n3) Decide in advance when you might quit and what the minimum version is"
+  },
+  "ja": {
+   "title": "三日坊主で終わらない新年の目標:AIにはこの順番で聞く",
+   "description": "ChatGPT・Gemini・Claudeで使える3つの質問です。\n\n1) 目標を数字にする(1日に使える時間も伝える)\n2) 12週間の計画を作る(最初の2週間はとても簡単に)\n3) あきらめそうな場面と「最小バージョン」を先に決める"
+  },
+  "id": {
+   "title": "Resolusi Tahun Baru yang Bertahan: Tanya AI dengan Urutan Ini",
+   "description": "Tiga prompt untuk ChatGPT, Gemini, dan Claude.\n\n1) Ubah tujuan menjadi angka\n2) Buat rencana 12 minggu, dua minggu pertama sangat mudah\n3) Tentukan lebih dulu versi minimumnya saat ingin menyerah"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Korea 2027: Four Ways to Get 9 Days Off in a Row",
+   "description": "Where a few vacation days turn into the longest breaks in the 2027 Korean calendar.\n\n1) Chuseok: 2 days off, September 11-19\n2) Lunar New Year: 3 days off, February 6-14\n3) May: 3 days off, May 1-9\n4) October: 4 days off, October 2-11 (10 days)\n\nBased on a five-day work week."
+  },
+  "ja": {
+   "title": "韓国2027年カレンダー:9連休以上が作れる4つの時期",
+   "description": "有休を何日つなげば何連休になるかを計算しました。\n\n1) 秋夕:2日 → 9月11日〜19日\n2) 旧正月:3日 → 2月6日〜14日\n3) 5月:3日 → 5月1日〜9日\n4) 10月:4日 → 10月2日〜11日(10連休)\n\n週5日勤務が基準です。"
+  },
+  "id": {
+   "title": "Korea 2027: Empat Cara Libur 9 Hari Berturut-turut",
+   "description": "Berapa hari cuti untuk libur terpanjang di Korea tahun 2027?\n\n1) Chuseok: cuti 2 hari, 11-19 September\n2) Imlek: cuti 3 hari, 6-14 Februari\n3) Mei: cuti 3 hari, 1-9 Mei\n4) Oktober: cuti 4 hari, 2-11 Oktober"
+  }
+ }
+}

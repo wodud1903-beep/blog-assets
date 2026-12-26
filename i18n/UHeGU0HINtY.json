@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Meeting Minutes From 30 to 5 Minutes: Send AI These 3 Lines",
+   "description": "Three prompts that turn rough notes into minutes, a task table and an email.\n\n1) Notes to minutes (tell it not to make anything up)\n2) A table: task, owner, deadline, status\n3) A sharing email with a three-line summary\n\nRemove confidential and customer data first."
+  },
+  "ja": {
+   "title": "議事録30分→5分:AIに送るのはこの3行だけ",
+   "description": "メモから議事録、やること表、共有メールまで仕上げる3つの質問です。\n\n1) メモを議事録に(作り話をしないよう必ず書く)\n2) やること|担当|締切|状態の表\n3) 3行の要約を入れた共有メール\n\n機密や顧客情報は消してから入れてください。"
+  },
+  "id": {
+   "title": "Notulen Rapat dari 30 Menit Jadi 5 Menit: Kirim 3 Baris Ini ke AI",
+   "description": "Tiga prompt dari catatan kasar menjadi notulen, tabel tugas, dan email.\n\n1) Catatan menjadi notulen (minta jangan mengarang)\n2) Tabel: tugas, penanggung jawab, tenggat, status\n3) Email dengan ringkasan tiga baris\n\nHapus dulu data rahasia."
+  }
+ }
+}

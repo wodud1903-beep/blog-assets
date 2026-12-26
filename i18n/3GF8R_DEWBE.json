@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Write Your Year-End Self Review With AI: Give It These 3 Notes",
+   "description": "The result depends on the notes you give the AI. Works in ChatGPT, Gemini and Claude.\n\n1) Note the number that changed and what you did yourself\n2) Ask for three sentences: situation, action, result\n3) Ask it to mark missing numbers as [check] so it does not make them up\n\nNever paste client names, real sales or confidential data."
+  },
+  "ja": {
+   "title": "年末の自己評価をAIで書く方法:メモ3行の渡し方がカギ",
+   "description": "AIに渡すメモで結果が変わります。ChatGPT・Gemini・Claudeで使えます。\n\n1) 変わった数字と自分がしたことを書く\n2) 状況→したこと→結果の3文で頼む\n3) メモにない数字は[要確認]と表示させる\n\n顧客名や実際の売上、機密情報は入れないでください。"
+  },
+  "id": {
+   "title": "Menulis Evaluasi Diri Akhir Tahun dengan AI: Beri 3 Catatan Ini",
+   "description": "Hasilnya tergantung catatan yang Anda berikan. Bisa di ChatGPT, Gemini, dan Claude.\n\n1) Tulis angka yang berubah dan apa yang Anda kerjakan sendiri\n2) Minta tiga kalimat: situasi, tindakan, hasil\n3) Minta tanda [cek] untuk angka yang tidak ada di catatan\n\nJangan masukkan nama klien atau data rahasia."
+  }
+ }
+}

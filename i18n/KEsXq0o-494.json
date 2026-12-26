@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Christmas Gift Ideas With AI: Tell It These 4 Things",
+   "description": "Works in ChatGPT, Gemini and Claude.\n\n1) Give the relationship, hobby, budget and date, and get 10 ideas\n2) Narrow to 3 and compare how likely they already own it\n3) Get a card message with a memory only you two share\n\nPrices and stock from AI can be wrong, so check the shop."
+  },
+  "ja": {
+   "title": "クリスマスプレゼント選びをAIに:伝えるのはこの4つだけ",
+   "description": "ChatGPT・Gemini・Claudeで使えます。\n\n1) 関係・趣味・予算・渡す日を伝えて候補10個\n2) 3個に絞り「すでに持っている確率」も比較\n3) 二人だけの思い出を入れたカード文\n\nAIの言う価格や在庫は間違うことがあります。お店で確認してください。"
+  },
+  "id": {
+   "title": "Ide Kado Natal dengan AI: Cukup Beri Tahu 4 Hal Ini",
+   "description": "Bisa di ChatGPT, Gemini, dan Claude.\n\n1) Sebut hubungan, hobi, anggaran, dan tanggal, lalu minta 10 ide\n2) Sisakan 3 dan bandingkan\n3) Minta ucapan kartu dengan kenangan berdua\n\nHarga dari AI bisa salah, jadi cek di toko."
+  }
+ }
+}

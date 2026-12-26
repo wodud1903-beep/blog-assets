@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "New Santa Fe Costs 1.99 Million Won More in Korea: What Changed?",
+   "description": "· Gas model: from 36.57 to 38.56 million won\n· Hybrid: from 41.22 to 43.14 million won\n· Hybrid power 235 to 242 hp, fuel economy 15.5 to 15.6 km/L\n\nKorean prices with 5% consumption tax. Background pictures are AI drawings and differ from the real car."
+  },
+  "ja": {
+   "title": "新型サンタフェ、韓国で199万ウォン値上げ:旧型と何が違う?",
+   "description": "・ガソリン車:3,657万 → 3,856万ウォンから\n・ハイブリッド:4,122万 → 4,314万ウォンから\n・ハイブリッド出力 235 → 242馬力、燃費 15.5 → 15.6km/L\n\n韓国価格、個別消費税5%基準。背景の絵はAIが描いたもので実車とは異なります。"
+  },
+  "id": {
+   "title": "Santa Fe Baru Naik 1,99 Juta Won di Korea: Apa Bedanya?",
+   "description": "· Bensin: dari 36,57 ke 38,56 juta won\n· Hybrid: dari 41,22 ke 43,14 juta won\n· Tenaga hybrid 235 ke 242 hp\n\nHarga Korea. Gambar latar dibuat AI dan berbeda dari mobil aslinya."
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Gemini Agent Settings: Should You Tap 'Always Allow'? (True or False Quiz)",
+   "description": "Don't allow, allow once, always allow: three quick questions.\n\n1) Does it ask before sending an email? Yes\n2) Does 'Always allow' apply only to that chat? No, it applies to all agent chats and tasks\n3) Does deleting the chat delete the document it made? No, files in Drive stay\n\nDo not connect accounts with work mail or customer data. Checked December 23."
+  },
+  "ja": {
+   "title": "Geminiエージェントの設定:「常に許可」を押しても大丈夫?○×クイズ",
+   "description": "許可しない・一度だけ許可・常に許可。迷うポイントを3問で整理しました。\n\n1) メールを送る前に確認する? → する\n2)「常に許可」はその会話だけ? → すべてのエージェントに適用\n3) 会話を消すと作った文書も消える? → ドライブのファイルは残る\n\n会社のメールや顧客情報があるアカウントは接続しないでください。12月23日確認。"
+  },
+  "id": {
+   "title": "Pengaturan Gemini Agent: Amankah Menekan 'Selalu Izinkan'? (Kuis)",
+   "description": "Jangan izinkan, izinkan sekali, atau selalu izinkan?\n\n1) Apakah bertanya sebelum mengirim email? Ya\n2) 'Selalu izinkan' hanya untuk chat itu? Tidak, berlaku untuk semua tugas agen\n3) Hapus chat, dokumennya ikut hilang? Tidak, file tetap di Drive\n\nJangan hubungkan akun kantor."
+  }
+ }
+}

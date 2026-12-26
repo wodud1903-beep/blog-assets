@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Gemini Agent Is Now Free in Korea: What Works and What Doesn't",
+   "description": "Google's Gemini Agent opened for free in Korea. Here is what you can do with it.\n\n· Works: morning briefing, draft email replies, adding calendar events, price research\n· Not yet: calling shops for you, paying with Google Pay\n· It asks before important steps such as sending or paying\n· For personal accounts, 18 and over\n\nChecked December 22."
+  },
+  "ja": {
+   "title": "Geminiエージェントが韓国で無料公開:できること・できないこと",
+   "description": "Googleの「Geminiエージェント」が韓国でも無料で使えるようになりました。\n\n・できる:朝のまとめ、返信の下書き、予定の登録、価格調べ\n・まだできない:お店への電話、Google Payでの支払い\n・送信や支払いの前に確認する\n・18歳以上の個人アカウントが対象\n\n12月22日確認。"
+  },
+  "id": {
+   "title": "Gemini Agent Kini Gratis di Korea: Yang Bisa dan Belum Bisa",
+   "description": "Gemini Agent dari Google dibuka gratis di Korea.\n\n· Bisa: ringkasan pagi, draf balasan email, jadwal kalender, riset harga\n· Belum bisa: menelepon toko, membayar dengan Google Pay\n· Selalu bertanya sebelum langkah penting\n· Untuk akun pribadi usia 18 tahun ke atas"
+  }
+ }
+}

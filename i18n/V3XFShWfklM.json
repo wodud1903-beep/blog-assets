@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Find Forgotten Subscriptions With AI: Paste Your Card History",
+   "description": "Works in ChatGPT, Gemini and Claude.\n\n1) Paste the last 3 months and sort by category\n2) Remove card numbers, names and approval numbers first\n3) Ask for payments that repeat with the same amount and a one-year total\n\nAI can make mistakes in long sums, so compare the total with your card app."
+  },
+  "ja": {
+   "title": "使っていないサブスクをAIで見つける方法:カード明細を貼るだけ",
+   "description": "ChatGPT・Gemini・Claudeで使えます。\n\n1) 直近3か月の明細を貼って分類\n2) 貼る前にカード番号・名前・承認番号を消す\n3) 毎月同じ金額の支払いを探し、1年の合計を出す\n\nAIは長い計算で間違えることがあります。合計はカード会社のアプリと照らし合わせてください。"
+  },
+  "id": {
+   "title": "Temukan Langganan yang Terlupa dengan AI: Tempel Riwayat Kartu",
+   "description": "Bisa di ChatGPT, Gemini, dan Claude.\n\n1) Tempel 3 bulan terakhir dan kelompokkan\n2) Hapus dulu nomor kartu, nama, dan nomor persetujuan\n3) Cari pembayaran yang sama tiap bulan dan hitung total setahun\n\nCocokkan totalnya dengan aplikasi kartu Anda."
+  }
+ }
+}

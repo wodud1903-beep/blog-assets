@@ -1,0 +1,16 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Santa Fe Hybrid vs Gas: How Many Years to Break Even? (Korean prices)",
+   "description": "The new Santa Fe hybrid costs 4.58 million won more than the gas model in Korea. How long until it pays off?\n\n· Fuel saved at 15,000 km a year: about 820,000 won\n· Car tax saved: about 360,000 won\n· 4.58 million / 1.18 million = about 3.9 years\n\nBased on official Korean prices and the average fuel price on December 24. Insurance and maintenance are not included."
+  },
+  "ja": {
+   "title": "サンタフェ ハイブリッドは何年で元が取れる?ガソリン車との差を計算(韓国価格)",
+   "description": "新型サンタフェのハイブリッドは韓国でガソリン車より458万ウォン高い。何年乗れば元が取れるかを公式の数字で計算しました。\n\n・年1万5千kmで燃料代 約82万ウォン節約\n・自動車税 約36万ウォン節約\n・458万 ÷ 118万 = 約3.9年\n\n12月24日の平均ガソリン価格が基準。保険料と整備費は含みません。"
+  },
+  "id": {
+   "title": "Santa Fe Hybrid vs Bensin: Berapa Tahun Balik Modal? (harga Korea)",
+   "description": "Santa Fe hybrid terbaru di Korea lebih mahal 4,58 juta won daripada versi bensin. Berapa lama balik modalnya?\n\n· Hemat bensin (15.000 km/tahun): sekitar 820.000 won\n· Hemat pajak: sekitar 360.000 won\n· Hasil: sekitar 3,9 tahun\n\nBerdasarkan harga resmi Korea dan harga bensin rata-rata 24 Desember."
+  }
+ }
+}

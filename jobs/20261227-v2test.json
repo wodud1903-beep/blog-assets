@@ -1,0 +1,48 @@
+{
+ "descriptions": [
+  {
+   "video_id": "lD2L25LjRVI",
+   "url": "https://gotohome8.blogspot.com/2026/12/199.html",
+   "line": "📋 표와 자세한 내용 (블로그 '퇴근 전 AI')"
+  }
+ ],
+ "localize": [
+  {
+   "video_id": "UHeGU0HINtY",
+   "localizations": {
+    "en": {
+     "title": "Meeting Minutes From 30 to 5 Minutes: Send AI These 3 Lines",
+     "description": "Three prompts that turn rough notes into minutes, a task table and an email.\n\n1) Notes to minutes (tell it not to make anything up)\n2) A table: task, owner, deadline, status\n3) A sharing email with a three-line summary\n\nRemove confidential and customer data first."
+    }
+   }
+  }
+ ],
+ "thumbnails": [
+  {
+   "video_id": "UHeGU0HINtY",
+   "url": "https://raw.githubusercontent.com/wodud1903-beep/blog-assets/main/thumb/2026-12-21-07.jpg"
+  }
+ ],
+ "playlists": [
+  {
+   "video_id": "UHeGU0HINtY",
+   "playlist_id": "PLRY1HqcVQo70"
+  }
+ ],
+ "comments": [
+  {
+   "video_id": "UHeGU0HINtY",
+   "text": "확인용"
+  }
+ ],
+ "reads": [
+  {
+   "name": "one",
+   "url": "https://www.googleapis.com/youtube/v3/videos",
+   "query": {
+    "part": "snippet,localizations,status",
+    "id": "lD2L25LjRVI,UHeGU0HINtY"
+   }
+  }
+ ]
+}

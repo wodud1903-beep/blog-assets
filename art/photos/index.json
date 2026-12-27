@@ -3089,5 +3089,88 @@
   "creator": "jplenio",
   "page": "https://pixabay.com/photos/forest-woods-autumn-nature-3804001/",
   "source": "pixabay"
+ },
+ {
+  "name": "halla-baengnokdam",
+  "file": "halla-baengnokdam.jpg",
+  "tags": [
+   "제주",
+   "한라산",
+   "백록담",
+   "눈",
+   "겨울",
+   "국내여행"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "sanga979",
+  "page": "https://pixabay.com/photos/winter-snow-mountain-jeju-island-2250856/",
+  "source": "pixabay",
+  "place": "제주 한라산 백록담"
+ },
+ {
+  "name": "halla-frost",
+  "file": "halla-frost.jpg",
+  "tags": [
+   "제주",
+   "한라산",
+   "상고대",
+   "눈꽃",
+   "겨울",
+   "국내여행"
+  ],
+  "size": [
+   1280,
+   854
+  ],
+  "license": "Pixabay",
+  "creator": "ajs1980518",
+  "page": "https://pixabay.com/photos/snow-white-winter-tree-nature-4810800/",
+  "source": "pixabay",
+  "place": "제주 한라산"
+ },
+ {
+  "name": "deogyu-white",
+  "file": "deogyu-white.jpg",
+  "tags": [
+   "덕유산",
+   "무주",
+   "눈",
+   "상고대",
+   "겨울",
+   "국내여행"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "Dongjakgumin",
+  "page": "https://pixabay.com/photos/deogyusan-sanggodae-snow-mountain-2429596/",
+  "source": "pixabay",
+  "place": "덕유산"
+ },
+ {
+  "name": "taebaek-ridge",
+  "file": "taebaek-ridge.jpg",
+  "tags": [
+   "태백산",
+   "눈",
+   "겨울",
+   "등산",
+   "국내여행"
+  ],
+  "size": [
+   1280,
+   720
+  ],
+  "license": "Pixabay",
+  "creator": "Superstarman",
+  "page": "https://pixabay.com/photos/taebaek-normal-mountain-snow-scene-2094135/",
+  "source": "pixabay",
+  "place": "태백산"
  }
 ]

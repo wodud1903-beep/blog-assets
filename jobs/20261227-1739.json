@@ -1,0 +1,52 @@
+{
+ "comments": [
+  {
+   "video_id": "lgt36ARcwWY",
+   "text": "올해 안내에 적힌 '새벽 2시'는 막차가 종착역에 닿는 시각이에요. 시내 역에서는 그보다 먼저 떠나요 🔔\n보신각 앞이 너무 붐비면 광화문광장과 DDP에서도 영상으로 같이 카운트다운해요. 추우면 보신각 사거리 둘레 쉼터 6곳에서 쉬어 가세요.\n역 네 곳까지 걷는 시간 표와, 우리 집까지 돌아오는 길을 짜 주는 부탁 글은 블로그에 정리해 뒀어요.\n👉 https://gotohome8.blogspot.com/2026/12/2.html\n(주소가 안 눌리면 채널 이름을 눌러 프로필 링크로 오세요)"
+  }
+ ],
+ "reads": [
+  {
+   "name": "1",
+   "url": "https://www.googleapis.com/youtube/v3/videos",
+   "query": {
+    "part": "snippet,statistics,status,contentDetails",
+    "id": "UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,TTNWZ6HIn0Q,m3qkRmU3uqg",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "2",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-27",
+    "metrics": "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained",
+    "dimensions": "video",
+    "sort": "-views",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "3",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-27",
+    "metrics": "views,engagedViews,averageViewPercentage",
+    "dimensions": "video,insightTrafficSourceType",
+    "filters": "video==UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,TTNWZ6HIn0Q,m3qkRmU3uqg"
+   }
+  },
+  {
+   "name": "4",
+   "url": "https://www.googleapis.com/youtube/v3/channels",
+   "query": {
+    "part": "statistics",
+    "id": "UCcz3NzgbBpeD_A6yvTqDRgQ"
+   }
+  }
+ ]
+}

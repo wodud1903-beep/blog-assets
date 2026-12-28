@@ -1,0 +1,17 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Engine off, heater still on? Hyundai Santa Fe Hybrid's Stay Mode explained",
+   "description": "The new Santa Fe Hybrid can keep the heater, screen and seats running while the engine is off. Stay Mode needs enough battery (35% or more). We also compare the 17-inch display option with the H-Pick trim price in Korea."
+  },
+  "ja": {
+   "title": "エンジンを切っても暖房が使える?新型サンタフェHVのステイモード",
+   "description": "新型サンタフェハイブリッドは、エンジンを止めたまま暖房や画面を使えます。バッテリー残量35%以上などの条件と、17インチ画面オプションの価格を韓国の公式資料で確認しました。"
+  },
+  "id": {
+   "title": "Mesin mati, pemanas tetap menyala? Stay Mode Hyundai Santa Fe Hybrid",
+   "description": "Santa Fe Hybrid terbaru bisa menyalakan pemanas dan layar saat mesin mati. Ada syarat sisa baterai minimal 35%. Kami juga membandingkan harga opsi layar 17 inci di Korea."
+  }
+ },
+ "captions": []
+}

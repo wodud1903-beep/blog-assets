@@ -3392,5 +3392,128 @@
   "creator": "6437364",
   "page": "https://pixabay.com/photos/peach-blossom-spring-tet-viet-3147420/",
   "source": "pixabay"
+ },
+ {
+  "name": "coaster-ride",
+  "file": "coaster-ride.jpg",
+  "tags": [
+   "놀이공원",
+   "롤러코스터",
+   "나들이"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "ignartonosbg",
+  "page": "https://pixabay.com/photos/jet-coaster-amusement-fair-fun-8779342/",
+  "source": "pixabay"
+ },
+ {
+  "name": "coaster-sky",
+  "file": "coaster-sky.jpg",
+  "tags": [
+   "놀이공원",
+   "롤러코스터",
+   "나들이"
+  ],
+  "size": [
+   1280,
+   854
+  ],
+  "license": "Pixabay",
+  "creator": "mammela",
+  "page": "https://pixabay.com/photos/roller-coaster-liseberg-sweden-7255670/",
+  "source": "pixabay"
+ },
+ {
+  "name": "ferris-snow",
+  "file": "ferris-snow.jpg",
+  "tags": [
+   "놀이공원",
+   "관람차",
+   "겨울",
+   "눈"
+  ],
+  "size": [
+   1280,
+   782
+  ],
+  "license": "Pixabay",
+  "creator": "12019",
+  "page": "https://pixabay.com/photos/ouzu-japan-sky-clouds-scenic-97426/",
+  "source": "pixabay"
+ },
+ {
+  "name": "ice-fishing-hole",
+  "file": "ice-fishing-hole.jpg",
+  "tags": [
+   "얼음낚시",
+   "겨울",
+   "축제",
+   "얼음"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "igrishkoff",
+  "page": "https://pixabay.com/photos/fishing-rod-hole-ice-winter-752584/",
+  "source": "pixabay"
+ },
+ {
+  "name": "ski-lift-snow",
+  "file": "ski-lift-snow.jpg",
+  "tags": [
+   "스키장",
+   "리프트",
+   "겨울",
+   "눈"
+  ],
+  "size": [
+   1280,
+   829
+  ],
+  "license": "Pixabay",
+  "creator": "Gylfi",
+  "page": "https://pixabay.com/photos/skiing-skier-winter-ski-kids-fun-8275214/",
+  "source": "pixabay"
+ },
+ {
+  "name": "ski-lift-riders",
+  "file": "ski-lift-riders.jpg",
+  "tags": [
+   "스키장",
+   "리프트",
+   "겨울"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "Ri_Ya",
+  "page": "https://pixabay.com/photos/snowboarding-ski-resort-slopes-4763731/",
+  "source": "pixabay"
+ },
+ {
+  "name": "ski-lift-trees",
+  "file": "ski-lift-trees.jpg",
+  "tags": [
+   "스키장",
+   "리프트",
+   "겨울",
+   "눈"
+  ],
+  "size": [
+   1280,
+   960
+  ],
+  "license": "Pixabay",
+  "creator": "derwiki",
+  "page": "https://pixabay.com/photos/skiing-snow-winter-cold-4835024/",
+  "source": "pixabay"
  }
 ]

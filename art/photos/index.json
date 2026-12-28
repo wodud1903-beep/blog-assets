@@ -3269,5 +3269,147 @@
   "page": "https://pixabay.com/photos/hoi-an-vietnam-lanterns-store-shop-6564496/",
   "source": "pixabay",
   "place": "호이안 등불 가게"
+ },
+ {
+  "name": "ev-plug",
+  "file": "ev-plug.jpg",
+  "tags": [
+   "자동차",
+   "전기차",
+   "충전"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "GoranH",
+  "page": "https://pixabay.com/photos/car-bmw-i8-roadster-battery-charging-3322152/",
+  "source": "pixabay"
+ },
+ {
+  "name": "ev-post",
+  "file": "ev-post.jpg",
+  "tags": [
+   "자동차",
+   "전기차",
+   "충전기"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "andreas160578",
+  "page": "https://pixabay.com/photos/electric-car-automobile-carsharing-4381728/",
+  "source": "pixabay"
+ },
+ {
+  "name": "won-calculator",
+  "file": "won-calculator.jpg",
+  "tags": [
+   "돈",
+   "계산",
+   "가계부",
+   "세금"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "HeungSoon",
+  "page": "https://pixabay.com/photos/don-money-call-finance-cash-3565700/",
+  "source": "pixabay"
+ },
+ {
+  "name": "won-coins",
+  "file": "won-coins.jpg",
+  "tags": [
+   "돈",
+   "동전",
+   "저축"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "HeungSoon",
+  "page": "https://pixabay.com/photos/coin-money-republic-of-korea-call-2870494/",
+  "source": "pixabay"
+ },
+ {
+  "name": "won-10000",
+  "file": "won-10000.jpg",
+  "tags": [
+   "돈",
+   "만원",
+   "월급",
+   "연금"
+  ],
+  "size": [
+   1280,
+   960
+  ],
+  "license": "Pixabay",
+  "creator": "helloabt_com",
+  "page": "https://pixabay.com/photos/don-saved-payment-money-tax-gold-2007219/",
+  "source": "pixabay"
+ },
+ {
+  "name": "senior-path",
+  "file": "senior-path.jpg",
+  "tags": [
+   "은퇴",
+   "산책",
+   "부부",
+   "공원"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "useche360",
+  "page": "https://pixabay.com/photos/elderly-happy-seniors-fatigue-4008796/",
+  "source": "pixabay"
+ },
+ {
+  "name": "danang-dragon-head",
+  "file": "danang-dragon-head.jpg",
+  "tags": [
+   "다낭",
+   "용다리",
+   "베트남",
+   "해외여행"
+  ],
+  "size": [
+   1280,
+   853
+  ],
+  "license": "Pixabay",
+  "creator": "Quangpraha",
+  "page": "https://pixabay.com/photos/vietnam-danang-dragon-bridge-city-3371442/",
+  "source": "pixabay",
+  "place": "다낭 용다리"
+ },
+ {
+  "name": "peach-blossom",
+  "file": "peach-blossom.jpg",
+  "tags": [
+   "베트남",
+   "설",
+   "복숭아꽃",
+   "봄"
+  ],
+  "size": [
+   1280,
+   903
+  ],
+  "license": "Pixabay",
+  "creator": "6437364",
+  "page": "https://pixabay.com/photos/peach-blossom-spring-tet-viet-3147420/",
+  "source": "pixabay"
  }
 ]

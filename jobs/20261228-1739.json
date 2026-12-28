@@ -1,0 +1,52 @@
+{
+ "comments": [
+  {
+   "video_id": "S4wepIXB7Z8",
+   "text": "1월 1일에는 은행 창구와 주민센터도 쉬고 4일(월)에 다시 열어요. 신세계 13곳, 현대 12곳 백화점도 그날을 휴점일로 올려 두었어요(12월 27일 기준).\n1월 10일 일요일에 문 여는 이마트는 지역마다 달라서, 매장 이름까지 표로 적어 두었어요.\n👉 https://gotohome8.blogspot.com/2026/12/12-27.html\n주소가 안 눌리면 채널 이름을 눌러 프로필 링크로 오세요. 우리 동네 마트는 무슨 요일에 쉬나요?"
+  }
+ ],
+ "reads": [
+  {
+   "name": "1",
+   "url": "https://www.googleapis.com/youtube/v3/videos",
+   "query": {
+    "part": "snippet,statistics,status,contentDetails",
+    "id": "UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,TTNWZ6HIn0Q,m3qkRmU3uqg",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "2",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-28",
+    "metrics": "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained",
+    "dimensions": "video",
+    "sort": "-views",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "3",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-28",
+    "metrics": "views,engagedViews,averageViewPercentage",
+    "dimensions": "video,insightTrafficSourceType",
+    "filters": "video==UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,TTNWZ6HIn0Q,m3qkRmU3uqg"
+   }
+  },
+  {
+   "name": "4",
+   "url": "https://www.googleapis.com/youtube/v3/channels",
+   "query": {
+    "part": "statistics",
+    "id": "UCcz3NzgbBpeD_A6yvTqDRgQ"
+   }
+  }
+ ]
+}

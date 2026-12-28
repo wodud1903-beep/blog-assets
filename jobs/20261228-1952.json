@@ -1,0 +1,25 @@
+{
+ "playlists": [
+  {
+   "video_id": "BFs9u_XkhJg",
+   "playlist_id": "PLYbtaZZVPa0U"
+  }
+ ],
+ "comments": [
+  {
+   "video_id": "BFs9u_XkhJg",
+   "text": "아이랑 간다면 하나 더요. 에버랜드 아이들 놀이터 플레이야드도 11월 23일~3월 4일 쉬어요. 롤러코스터(모니모RUSH, 옛 티익스프레스)가 목적이면 1월 1일까지 가거나, 다시 여는 2월 20일 뒤 평일이 좋아요.\n대기 시간은 2026년 1월 하루 평균이고, 그달에서 제일 붐빈 토요일과 제일 한가한 화요일을 견준 거예요.\n요일별 표와 1분 계산표는 여기 있어요 👉 https://gotohome8.blogspot.com/2026/12/1.html\n놀이공원에서 제일 오래 기다려 본 게 몇 분인가요?"
+  }
+ ],
+ "reads": [
+  {
+   "name": "uploads",
+   "url": "https://www.googleapis.com/youtube/v3/playlistItems",
+   "query": {
+    "part": "snippet,status",
+    "playlistId": "UUcz3NzgbBpeD_A6yvTqDRgQ",
+    "maxResults": "20"
+   }
+  }
+ ]
+}

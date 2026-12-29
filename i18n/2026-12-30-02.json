@@ -1,0 +1,17 @@
+{
+ "localizations": {
+  "en": {
+   "title": "I invented a proverb. AI explained its meaning and wrote an example (19 out of 24 times)",
+   "description": "I made up 8 proverbs that don't exist and asked an AI about each one three times. It explained them as real 19 out of 24 times. Adding one line to the end of the question brought it down to 0.\n\nTested on December 29, 2026 with Gemini 3.6 Flash, search off."
+  },
+  "ja": {
+   "title": "存在しないことわざをAIに聞いたら、意味と例文まで作りました（24回中19回）",
+   "description": "存在しないことわざ8個を作り、AIに3回ずつ聞きました。24回中19回、本物のように説明しました。質問の最後に一行足すと0回になりました。\n\n2026年12月29日、Gemini 3.6 Flash（検索オフ）で試した結果です。"
+  },
+  "id": {
+   "title": "Saya mengarang peribahasa, AI malah menjelaskan artinya (19 dari 24 kali)",
+   "description": "Saya membuat 8 peribahasa yang tidak ada dan menanyakannya ke AI masing-masing tiga kali. 19 dari 24 kali AI menjelaskannya seolah nyata. Setelah satu kalimat ditambahkan di akhir pertanyaan, hasilnya 0.\n\nDiuji 29 Desember 2026 dengan Gemini 3.6 Flash tanpa pencarian."
+  }
+ },
+ "captions": []
+}

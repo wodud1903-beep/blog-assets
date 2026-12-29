@@ -60,3 +60,19 @@
     rows.forEach(function (v) { spot.parentNode.insertBefore(card(v), spot); data(v); });
   }).catch(function () {});
 })();
+
+/* '사건 이야기' 메뉴: 그 주제의 글이 하나라도 올라온 뒤에만 위쪽 메뉴에 보인다(퇴근 전 AI) */
+(function () {
+  var nav = document.querySelector(".gt-nav"), L = "사건 이야기", K = "gt-late-2"; if (!nav || !window.fetch) return;
+  function add() {
+    if ([].some.call(nav.querySelectorAll("a"), function (x) { return x.textContent === L; })) return;
+    var a = document.createElement("a"); a.href = "/search/label/" + encodeURIComponent(L); a.textContent = L;
+    if (decodeURIComponent(location.pathname) === "/search/label/" + L) { a.className = "on"; a.setAttribute("aria-current", "page"); }
+    nav.insertBefore(a, nav.lastElementChild);
+  }
+  var s = null; try { s = localStorage.getItem(K); } catch (e) {}
+  if (s) return add();
+  fetch("/feeds/posts/summary/-/" + encodeURIComponent(L) + "?alt=json&max-results=1").then(function (r) { return r.json(); }).then(function (d) {
+    if (+d.feed.openSearch$totalResults.$t > 0) { try { localStorage.setItem(K, "1"); } catch (e) {} add(); }
+  }).catch(function () {});
+})();

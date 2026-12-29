@@ -19,6 +19,7 @@
   ["이슈 정리", "사건 이야기"].forEach(function (LATE, n) {
     var KEY = "gt-late-" + (n + 1);
     function late() {
+      if ($(".gt-nav a").some(function (x) { return x.textContent === LATE; })) return;
       var a = document.createElement("a"); a.href = "/search/label/" + encodeURIComponent(LATE); a.textContent = LATE;
       if (here === "/search/label/" + LATE) { a.className = "on"; a.setAttribute("aria-current", "page"); }
       nav.insertBefore(a, nav.lastElementChild);

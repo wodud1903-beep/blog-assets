@@ -1,0 +1,57 @@
+{
+ "localize": [
+  {
+   "video_id": "VVJ8COhO7FM",
+   "localizations": {
+    "en": {
+     "title": "Landing in Da Nang on Tet 2027? Closed shops come first (4-day order)",
+     "description": "Vietnam's Lunar New Year is February 6, 2027, one day before Korea's. Here is the order for four days in Da Nang.\n\n· Feb 6-7, 9 pm: the Dragon Bridge breathes fire (road closed from about 8:45 pm)\n· Day 2: Ba Na Hills, adults 1,000,000 VND\n· Day 3: Marble Mountains before 5 pm, then Hoi An lanterns\n· Pre-arrival form: free, online, from 72 hours before landing"
+    },
+    "ja": {
+     "title": "2027年テトのダナン、初日は閉まった店から(4日間の順番)",
+     "description": "2027年のベトナムの旧正月は2月6日。韓国より1日早いです。ダナン4日間の順番をまとめました。\n\n・2月6日と7日の21時: ドラゴンブリッジの火吹きショー(20時45分ごろから車両通行止め)\n・2日目: バナヒルズ、大人100万ドン\n・3日目: 17時に閉まる五行山、日が暮れたらホイアンのランタン\n・事前入国申告は到着72時間前からオンラインで無料"
+    },
+    "id": {
+     "title": "Tiba di Da Nang saat Tet 2027? Banyak toko tutup dulu (urutan 4 hari)",
+     "description": "Tahun Baru Imlek Vietnam jatuh pada 6 Februari 2027, sehari lebih awal dari Korea.\n\n· 6-7 Februari pukul 21.00: Jembatan Naga menyemburkan api (jalan ditutup sekitar 20.45)\n· Hari ke-2: Ba Na Hills, dewasa 1.000.000 VND\n· Hari ke-3: Marble Mountains sebelum pukul 17.00, lalu lentera Hoi An\n· Formulir pra-kedatangan gratis, online, mulai 72 jam sebelum tiba"
+    }
+   }
+  },
+  {
+   "video_id": "R_33uk9UN68",
+   "localizations": {
+    "en": {
+     "title": "A pilot was sucked out of the cockpit window at 17,300 ft. The crew held on for 22 minutes",
+     "description": "British Airways Flight 5390, June 10, 1990. The windscreen blew out at about 17,300 ft. A cabin crew member held the captain's legs until landing. All 87 people survived.\n\n84 of the 90 windscreen bolts were 0.66 mm too thin.\n\nAll scenes are original 3D drawings based on the official accident report."
+    },
+    "ja": {
+     "title": "高度5,300mで機長が操縦席の窓から吸い出された。22分間つかみ続けた乗務員",
+     "description": "1990年6月10日、ブリティッシュ・エアウェイズ5390便。高度約5,270mで操縦席の窓が飛び、乗務員が着陸まで機長の足をつかみ続けました。87人全員が生還。\n\n窓のボルト90本のうち84本が0.66mm細いものでした。\n\n映像はすべて事故報告書をもとにした自作の絵です。"
+    },
+    "id": {
+     "title": "Kapten tersedot keluar jendela kokpit di ketinggian 5.300 m, awak menahannya 22 menit",
+     "description": "British Airways 5390, 10 Juni 1990. Kaca depan kokpit lepas di ketinggian sekitar 5.270 m. Awak kabin memegang kaki kapten sampai mendarat. Semua 87 orang selamat.\n\n84 dari 90 baut kaca terlalu tipis 0,66 mm.\n\nSemua adegan adalah gambar 3D buatan sendiri."
+    }
+   }
+  }
+ ],
+ "thumbnails": [
+  {
+   "video_id": "VVJ8COhO7FM",
+   "url": "https://raw.githubusercontent.com/wodud1903-beep/blog-assets/main/thumb/2026-12-29-08.jpg"
+  }
+ ],
+ "playlists": [
+  {
+   "video_id": "VVJ8COhO7FM",
+   "playlist_id": "PLYbtaZZVPa0U"
+  }
+ ],
+ "descriptions": [
+  {
+   "video_id": "VVJ8COhO7FM",
+   "url": "https://gotohome8.blogspot.com/2026/12/2-6.html",
+   "line": "📋 표와 자세한 내용 (블로그 '퇴근 전 AI')"
+  }
+ ]
+}

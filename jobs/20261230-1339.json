@@ -1,0 +1,39 @@
+{
+ "comments": [
+  {
+   "video_id": "tIQks0YtDnw",
+   "text": "영상에 못 넣은 것 두 가지예요.\n· 집에서 충전할 수 있으면 조금 기다려 볼 만해요. 충전하는 하이브리드 50e가 2027년 상반기에 나올 차례이고, 값은 아직 안 나왔어요.\n· 옛 건물 주차칸은 너비 기준이 2.3m라, 새 X5를 넣으면 양옆이 15cm씩 남아요. 줄자로 먼저 재 보세요.\n네 모델 값과 1년 기름값 표는 여기 있어요 👉 https://gotohome8.blogspot.com/2026/12/bmw-x5-3802.html\n주소가 안 눌리면 채널 이름을 눌러 프로필 링크로 오세요."
+  },
+  {
+   "video_id": "dKTgu8o31Eg",
+   "text": "지어낸 답을 가려내는 법 하나 더요. 새 대화를 열고 똑같이 한 번 더 물어보세요. 없는 책은 물을 때마다 작가 이름이 바뀌었어요.\n그런데 법 조항은 안 속더라고요. 근로기준법 245조를 물으니 116조까지만 있다고 답했어요.\n한 줄로도 안 막히는 경우 세 가지와 복사용 문구 👉 https://gotohome8.blogspot.com/2026/12/ai-72.html\n주소가 안 눌리면 채널 이름을 눌러 프로필 링크로 오세요. 여러분이 받은 가장 황당한 답은 뭐였나요?"
+  },
+  {
+   "video_id": "4qP_Tk3PA9k",
+   "text": "인터넷에 도는 ‘창밖에 매달린 기장’ 사진은 실제 사진이 아니라 재연 장면이에요. 이야기는 진짜고요.\n영상에 다 못 넣은 것도 있어요. 조사관들이 다른 비행기를 열어 보니, 같은 항공사 두 대에서 짧은 나사가 41개, 다른 회사 두 대에서 107개 더 나왔어요.\n막을 수 있던 순간 여섯 번과 22분 시간표는 여기 정리했어요 👉 https://gotohome8.blogspot.com/2026/12/5390-22-90.html?utm_source=youtube&utm_medium=video_comment&utm_campaign=2026-12-30-ba5390\n여러분이라면 기장을 놓지 않을 수 있었을까요?"
+  }
+ ],
+ "descriptions": [
+  {
+   "video_id": "0UnA9HknWQQ",
+   "url": "https://gotohome8.blogspot.com/2026/12/5390-22-90.html",
+   "line": "📋 표와 자세한 내용 (블로그 '퇴근 전 AI')"
+  },
+  {
+   "video_id": "4qP_Tk3PA9k",
+   "url": "https://gotohome8.blogspot.com/2026/12/5390-22-90.html?utm_source=youtube&utm_medium=video_desc&utm_campaign=2026-12-30-ba5390",
+   "line": "📋 22분을 분 단위로 정리한 표와 나사 그림 (블로그 '퇴근 전 AI')"
+  }
+ ],
+ "reads": [
+  {
+   "name": "uploads",
+   "url": "https://www.googleapis.com/youtube/v3/playlistItems",
+   "query": {
+    "part": "snippet,status",
+    "playlistId": "UUcz3NzgbBpeD_A6yvTqDRgQ",
+    "maxResults": "20"
+   }
+  }
+ ]
+}

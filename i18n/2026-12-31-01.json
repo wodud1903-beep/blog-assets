@@ -1,0 +1,17 @@
+{
+ "localizations": {
+  "en": {
+   "title": "Paid 2.35 million won a month, yet below Korea's 2027 minimum wage? Check line 3 of the payslip",
+   "description": "Korea's minimum wage is 10,700 won an hour from January 1, 2027, or 2,236,300 won a month for a 40-hour week (209 paid hours).\n\n· Fixed overtime, night and holiday pay do not count toward it\n· Base pay, monthly cash meal allowance and monthly bonuses do\n· Example: 2,350,000 - 150,000 overtime = 2,200,000, divided by 209 hours = 10,526 won, 174 won short\n\nGeneral information, not legal advice."
+  },
+  "ja": {
+   "title": "月給235万ウォンなのに最低賃金未満?給与明細の3行目を引いてみると(韓国2027年)",
+   "description": "韓国の2027年の最低賃金は時給10,700ウォン、週40時間なら月2,236,300ウォン(209時間)です。\n\n・固定残業代、深夜・休日手当は計算から引く\n・基本給、毎月現金で出る食事手当と賞与は入れる\n・例: 235万-残業代15万=220万、209時間で割ると10,526ウォン。174ウォン足りません\n\n一般的な情報です。"
+  },
+  "id": {
+   "title": "Gaji 2,35 juta won tapi di bawah upah minimum Korea 2027? Cek baris ketiga slip gaji",
+   "description": "Mulai 1 Januari 2027 upah minimum Korea 10.700 won per jam, atau 2.236.300 won per bulan untuk 40 jam seminggu (209 jam).\n\n· Uang lembur tetap, tunjangan malam dan hari libur tidak dihitung\n· Gaji pokok, uang makan tunai bulanan, dan bonus bulanan dihitung\n· Contoh: 2.350.000 - 150.000 = 2.200.000, dibagi 209 jam = 10.526 won, kurang 174 won\n\nInformasi umum, bukan nasihat hukum."
+  }
+ },
+ "captions": []
+}

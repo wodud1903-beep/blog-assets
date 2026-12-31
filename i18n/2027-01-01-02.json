@@ -1,0 +1,17 @@
+{
+ "localizations": {
+  "en": {
+   "title": "I asked AI for a lunch menu 100 times. It only ever gave 3 answers",
+   "description": "Same question, a fresh chat every time, answers counted.\n\n· Lunch (100 times): kimchi stew 40, pork cutlet 39, spicy pork 21\n· \"Nothing obvious, please\" (100): mazesoba 68\n· Puppy name (100): three names made up 97\n· Movie for tonight (60): About Time, all 60\n\nTry this: ask for 10 numbered options, then let the last digit of the current minute choose. The menu went from 3 to 20.\n\nTested with Gemini 3.6 Flash on December 30, 2026."
+  },
+  "ja": {
+   "title": "AIにランチを100回聞いたら、答えは3つだけでした",
+   "description": "同じ質問を毎回新しいチャットで聞き、答えを数えました。\n\n・ランチ(100回): キムチチゲ40、とんかつ39、豚肉炒め21\n・「ありきたりなもの以外で」(100回): まぜそば68\n・子犬の名前(100回): 3つの名前で97\n・今夜の映画(60回): 60回とも同じ映画\n\nコツ: 候補を10個番号つきで出してもらい、今の「分」の下一桁で選ぶ。3種類が20種類に増えました。\n\n2026年12月30日、Gemini 3.6 Flashで試した結果です。"
+  },
+  "id": {
+   "title": "Saya tanya menu makan siang ke AI 100 kali, jawabannya cuma 3",
+   "description": "Pertanyaan sama, chat baru setiap kali, jawabannya dihitung.\n\n· Makan siang (100x): kimchi jjigae 40, tonkatsu 39, tumis babi pedas 21\n· Nama anak anjing (100x): tiga nama saja 97 kali\n· Film malam ini (60x): 60 kali film yang sama\n\nTips: minta 10 pilihan bernomor, lalu pilih dengan angka terakhir menit sekarang. Dari 3 jadi 20 menu.\n\nDiuji dengan Gemini 3.6 Flash, 30 Desember 2026."
+  }
+ },
+ "captions": []
+}

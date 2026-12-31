@@ -1,0 +1,59 @@
+{
+ "videos": [
+  {
+   "video_id": "W7Urwhoa62M",
+   "pack": "2027-01-01-01.json",
+   "thumb": "https://raw.githubusercontent.com/wodud1903-beep/blog-assets/main/thumb/2027-01-01-01.jpg",
+   "playlist_id": "PLOftjG6PlVR8",
+   "comment": "영상에서 지나간 지도를 조금 더 풀어 보면, 1월 1일 새벽 기준으로 휘발유가 가장 비싼 곳은 서울(1리터 1,840원), 가장 싼 곳은 대구(1,776원)였어요. 64원 차이라서 50리터를 넣으면 3,200원이 벌어집니다.\n\n여러분 동네 주유소는 지금 얼마인가요? 지역이랑 같이 적어 주세요 ⛽"
+  },
+  {
+   "video_id": "hy5MBRNag3c",
+   "comment": "영상에 다 담지 못한 이야기 하나. 기억이 가장 잘 섞이는 때는 '언제, 누구에게 들었는지'를 잊었을 때라고 해요. 내용은 남고 출처만 지워지는 거예요. 그래서 중요한 일은 그날 바로 짧게 적어 두면 나중에 비교할 수 있습니다.\n\n세 번 가운데 몇 번 속으셨나요? 숫자만 적어 주세요."
+  }
+ ],
+ "reads": [
+  {
+   "name": "1",
+   "url": "https://www.googleapis.com/youtube/v3/videos",
+   "query": {
+    "part": "snippet,statistics,status,contentDetails",
+    "id": "UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,1xxdvyESnGI,UK-8sykIx6k,hTeT_QBOZlA,F4dvUpxjzF4,McoR5sHgcmw,BH88mriONSs,4lJbYUNUvvY,VVJ8COhO7FM,tIQks0YtDnw,dKTgu8o31Eg,0UnA9HknWQQ,skZDNL-EjgQ,YNTRwsQySNs,U8HFBJfHytI,uUuO9XweTZ8,W7Urwhoa62M,JzNmKtZqHbc,VD023pkKFqQ,TTNWZ6HIn0Q,m3qkRmU3uqg,BFs9u_XkhJg,PuWoeWI5i8g,4qP_Tk3PA9k,hy5MBRNag3c",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "2",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-01",
+    "metrics": "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained",
+    "dimensions": "video",
+    "sort": "-views",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "3",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-01",
+    "metrics": "views,engagedViews,averageViewPercentage",
+    "dimensions": "video,insightTrafficSourceType",
+    "filters": "video==UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,1xxdvyESnGI,UK-8sykIx6k,hTeT_QBOZlA,F4dvUpxjzF4,McoR5sHgcmw,BH88mriONSs,4lJbYUNUvvY,VVJ8COhO7FM,tIQks0YtDnw,dKTgu8o31Eg,0UnA9HknWQQ,skZDNL-EjgQ,YNTRwsQySNs,U8HFBJfHytI,uUuO9XweTZ8,W7Urwhoa62M,JzNmKtZqHbc,VD023pkKFqQ,TTNWZ6HIn0Q,m3qkRmU3uqg,BFs9u_XkhJg,PuWoeWI5i8g,4qP_Tk3PA9k,hy5MBRNag3c"
+   }
+  },
+  {
+   "name": "4",
+   "url": "https://www.googleapis.com/youtube/v3/channels",
+   "query": {
+    "part": "statistics",
+    "id": "UCcz3NzgbBpeD_A6yvTqDRgQ"
+   }
+  }
+ ]
+}

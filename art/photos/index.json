@@ -3620,5 +3620,77 @@
   "creator": "",
   "page": "https://pixabay.com/photos/id-6688945/",
   "source": "pixabay"
+ },
+ {
+  "name": "milk-carton-pour",
+  "file": "milk-carton-pour.jpg",
+  "tags": [
+   "우유",
+   "우유팩",
+   "종이팩",
+   "아침"
+  ],
+  "size": [
+   1280,
+   842
+  ],
+  "license": "Pixabay",
+  "creator": "Alexas_Fotos",
+  "page": "https://pixabay.com/photos/milk-glass-healthy-drink-fresh-4147837/",
+  "source": "pixabay"
+ },
+ {
+  "name": "toilet-rolls-navy",
+  "file": "toilet-rolls-navy.jpg",
+  "tags": [
+   "화장지",
+   "휴지",
+   "생활용품",
+   "교환"
+  ],
+  "size": [
+   1280,
+   831
+  ],
+  "license": "Pixabay",
+  "creator": "lyperzyt",
+  "page": "https://pixabay.com/photos/toilet-paper-toilet-paper-loo-4974461/",
+  "source": "pixabay"
+ },
+ {
+  "name": "waste-paper-stack",
+  "file": "waste-paper-stack.jpg",
+  "tags": [
+   "폐지",
+   "종이",
+   "분리배출",
+   "재활용"
+  ],
+  "size": [
+   1253,
+   1280
+  ],
+  "license": "Pixabay",
+  "creator": "AlfLucio",
+  "page": "https://pixabay.com/photos/cardboard-waste-paper-i-decline-4596624/",
+  "source": "pixabay"
+ },
+ {
+  "name": "lecture-hall",
+  "file": "lecture-hall.jpg",
+  "tags": [
+   "강의",
+   "강사",
+   "강당",
+   "일자리"
+  ],
+  "size": [
+   1280,
+   914
+  ],
+  "license": "Pixabay",
+  "creator": "WOKANDAPIX",
+  "page": "https://pixabay.com/photos/classroom-lecture-hall-college-1699745/",
+  "source": "pixabay"
  }
 ]

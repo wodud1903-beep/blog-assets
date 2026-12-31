@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "video_id": "u9ZxiLxx4T4",
+   "thumb": "https://raw.githubusercontent.com/wodud1903-beep/blog-assets/main/thumb/2027-01-02-03.jpg"
+  },
+  {
+   "video_id": "ip5VvdjqEPQ",
+   "pack": "_captest.json"
+  }
+ ],
+ "reads": [
+  {
+   "name": "1",
+   "url": "https://www.googleapis.com/youtube/v3/videos",
+   "query": {
+    "part": "snippet,statistics,status,contentDetails",
+    "id": "UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,1xxdvyESnGI,UK-8sykIx6k,hTeT_QBOZlA,F4dvUpxjzF4,McoR5sHgcmw,BH88mriONSs,4lJbYUNUvvY,VVJ8COhO7FM,tIQks0YtDnw,dKTgu8o31Eg,0UnA9HknWQQ,skZDNL-EjgQ,YNTRwsQySNs,U8HFBJfHytI,uUuO9XweTZ8,wFj-aPhxf3c,u9ZxiLxx4T4,TTNWZ6HIn0Q,m3qkRmU3uqg,BFs9u_XkhJg,PuWoeWI5i8g,4qP_Tk3PA9k,hy5MBRNag3c",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "2",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-01",
+    "metrics": "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained",
+    "dimensions": "video",
+    "sort": "-views",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "3",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-01",
+    "metrics": "views,engagedViews,averageViewPercentage",
+    "dimensions": "video,insightTrafficSourceType",
+    "filters": "video==UHeGU0HINtY,ef9tMfooXrk,KEsXq0o-494,PgM2u89AWhs,V3XFShWfklM,lD2L25LjRVI,asVIu-hxABw,3GF8R_DEWBE,LGriBzkZNMk,ip5VvdjqEPQ,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,1xxdvyESnGI,UK-8sykIx6k,hTeT_QBOZlA,F4dvUpxjzF4,McoR5sHgcmw,BH88mriONSs,4lJbYUNUvvY,VVJ8COhO7FM,tIQks0YtDnw,dKTgu8o31Eg,0UnA9HknWQQ,skZDNL-EjgQ,YNTRwsQySNs,U8HFBJfHytI,uUuO9XweTZ8,wFj-aPhxf3c,u9ZxiLxx4T4,TTNWZ6HIn0Q,m3qkRmU3uqg,BFs9u_XkhJg,PuWoeWI5i8g,4qP_Tk3PA9k,hy5MBRNag3c"
+   }
+  },
+  {
+   "name": "4",
+   "url": "https://www.googleapis.com/youtube/v3/channels",
+   "query": {
+    "part": "statistics",
+    "id": "UCcz3NzgbBpeD_A6yvTqDRgQ"
+   }
+  }
+ ]
+}

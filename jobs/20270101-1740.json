@@ -1,0 +1,68 @@
+{
+ "videos": [
+  {
+   "video_id": "JzNmKtZqHbc",
+   "url": "https://gotohome8.blogspot.com/2027/01/ai-100-3.html",
+   "line": "📋 표와 자세한 내용 (블로그 '퇴근 전 AI')",
+   "comment": "영상에 안 나온 것 두 가지 더 물어봤어요.\n· 이번 주말 국내 여행지(60번): 강릉 52, 경주 8. 두 곳뿐\n· 1부터 100 사이 아무 숫자(100번): 42가 85번\n같은 AI를 쓰는 사람끼리는 답도 겹치기 쉬우니, 비밀번호나 추첨 번호는 AI에게 골라 달라고 하지 마세요.\n\n남들과 안 겹치는 강아지 이름을 받는 부탁 글과, 어제 먹은 것·예산까지 넣는 점심 부탁 글은 여기 있어요 👉 https://gotohome8.blogspot.com/2027/01/ai-100-3.html\n주소가 안 눌리면 채널 이름을 눌러 프로필 링크로 오세요."
+  },
+  {
+   "video_id": "XBQqP71RV4k",
+   "pack": "2027-01-02-02.json",
+   "thumb": "https://raw.githubusercontent.com/wodud1903-beep/blog-assets/main/thumb/2027-01-02-02.jpg",
+   "playlist_id": "PLOftjG6PlVR8",
+   "url": "https://gotohome8.blogspot.com/2026/12/1-1.html",
+   "line": "📋 표와 자세한 내용 (블로그 '퇴근 전 AI')"
+  },
+  {
+   "video_id": "ChEn5g_JS_w",
+   "pack": "2027-01-01-jascon4.json",
+   "thumb": "https://raw.githubusercontent.com/wodud1903-beep/blog-assets/media/2027-01-01-jascon4.jpg",
+   "playlist_id": "PLbnD4QCGFCRc"
+  }
+ ],
+ "reads": [
+  {
+   "name": "1",
+   "url": "https://www.googleapis.com/youtube/v3/videos",
+   "query": {
+    "part": "snippet,statistics,status,contentDetails",
+    "id": "UHeGU0HINtY,KEsXq0o-494,PgM2u89AWhs,lD2L25LjRVI,asVIu-hxABw,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,hTeT_QBOZlA,F4dvUpxjzF4,BH88mriONSs,VVJ8COhO7FM,tIQks0YtDnw,0UnA9HknWQQ,PuWoeWI5i8g,4qP_Tk3PA9k,skZDNL-EjgQ,YNTRwsQySNs,uUuO9XweTZ8,hy5MBRNag3c,W7Urwhoa62M,JzNmKtZqHbc,VD023pkKFqQ,ChEn5g_JS_w,XBQqP71RV4k",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "2",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-01",
+    "metrics": "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained",
+    "dimensions": "video",
+    "sort": "-views",
+    "maxResults": "50"
+   }
+  },
+  {
+   "name": "3",
+   "url": "https://youtubeanalytics.googleapis.com/v2/reports",
+   "query": {
+    "ids": "channel==MINE",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-01",
+    "metrics": "views,engagedViews,averageViewPercentage",
+    "dimensions": "video,insightTrafficSourceType",
+    "filters": "video==UHeGU0HINtY,KEsXq0o-494,PgM2u89AWhs,lD2L25LjRVI,asVIu-hxABw,QuI1BUIS-PM,xehC6m7hMMs,RX-6EKRZ8XE,6jQNp2NUrCc,2QeXCsDIvQw,4d_4MKeAKlw,G0TecV1khqI,bqNkRBclb_A,vQIGhTDHzLk,ueh931N6tSE,lgt36ARcwWY,0eSeRPuxNVk,5sWs7-FSJrw,S4wepIXB7Z8,omXB49QYF04,D0QPjU2Vyrs,hTeT_QBOZlA,F4dvUpxjzF4,BH88mriONSs,VVJ8COhO7FM,tIQks0YtDnw,0UnA9HknWQQ,PuWoeWI5i8g,4qP_Tk3PA9k,skZDNL-EjgQ,YNTRwsQySNs,uUuO9XweTZ8,hy5MBRNag3c,W7Urwhoa62M,JzNmKtZqHbc,VD023pkKFqQ,ChEn5g_JS_w,XBQqP71RV4k"
+   }
+  },
+  {
+   "name": "4",
+   "url": "https://www.googleapis.com/youtube/v3/channels",
+   "query": {
+    "part": "statistics",
+    "id": "UCcz3NzgbBpeD_A6yvTqDRgQ"
+   }
+  }
+ ]
+}
